@@ -54,6 +54,9 @@ jobs:
               MODEL_DEPLOYMENT_NAME="${{ secrets.MODEL_DEPLOYMENT_NAME }}" \
               AZURE_CLIENT_ID="${{ secrets.AZURE_CLIENT_ID }}" \
               AZURE_TENANT_ID="${{ secrets.AZURE_TENANT_ID }}" \
+              AZURE_SEARCH_ENDPOINT="${{ secrets.AZURE_SEARCH_ENDPOINT }}" \
+              AZURE_SEARCH_INDEX_NAME="${{ secrets.AZURE_SEARCH_INDEX_NAME }}" \
             --secure-environment-variables \
-              AZURE_CLIENT_SECRET="${{ secrets.AZURE_CLIENT_SECRET }}"
+              AZURE_CLIENT_SECRET="${{ secrets.AZURE_CLIENT_SECRET }}" \
+              AZURE_SEARCH_API_KEY="${{ secrets.AZURE_SEARCH_API_KEY }}"
 
